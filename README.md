@@ -1,5 +1,5 @@
-# webpack-template
-Template to use webpack merged and with image compatibility quickly
+# Homepage-example
+A small homepage to test media queries
 
 To install dependencies run `npm install` command.
 
