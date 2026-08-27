@@ -12,8 +12,13 @@ body {
   display: grid;
   grid-template-rows: 3fr 1fr;
   grid-template-columns: 1fr;
-  min-width: 100vw;
+  max-width: 100vw;
   overflow-x: hidden;
+}
+
+.wrapper {
+  overflow-x: hidden;
+  position: relative;
 }
 
 main {
@@ -24,17 +29,17 @@ main {
 header {
   display: grid;
   grid-template-columns: 1fr 2fr;
-  padding-left: 20vw;
-  padding-right: 20vw;
+  padding-left: 5vw;
+  padding-right: 5vw;
   padding-top: 2vh;
   padding-bottom: 2vh;
-  align-items: center;
 }
 
 .picture {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-self: end;
+  justify-content: center;
 }
 
 .picture > p {
@@ -46,16 +51,17 @@ header {
 }
 
 .picture > img {
-  box-shadow: 6px 6px 10px rgba(0,0,0,0.15);
+  box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.15);
 }
+
 .about {
   display: flex;
   background-color: white;
   flex-direction: column;
-  margin: 1vw 1vw 5vw 0;
+  margin: 2vw 2vw 6vw 0;
   padding: 1vw;
   justify-content: space-evenly;
-  box-shadow: 6px 6px 10px rgba(0,0,0,0.15);
+  box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.15);
 }
 
 .about > p {
@@ -89,5 +95,25 @@ header {
   top: -12vw;
   left: -10vw;
   transform: rotate(-12grad);
-  box-shadow: 6px 6px 10px rgba(0,0,0,0.15);
+  box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 500px) {
+  header {
+    grid-template-columns: 1fr;
+  }
+
+  .picture {
+    align-items: center;
+  }
+
+  .picture > p {
+    font-size: clamp(1rem, 8vw, 5rem);
+    bottom: 10vw;
+  }
+
+  .picture > img {
+    width: 80vmin;
+
+  }
 }
